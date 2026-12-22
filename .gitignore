@@ -1,0 +1,14 @@
+# Arquivos gerados ficam fora do Git
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+
+# Segredos nunca entram no repositório
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+secrets/

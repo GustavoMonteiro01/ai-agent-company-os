@@ -1,0 +1,15 @@
+[project]
+name = "ai-agent-company-os"
+version = "1.1.0"
+description = "Empresa operada por agentes de IA no Claude Code, com hooks de segurança e validação de tarefas."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Gustavo Monteiro" }]
+dependencies = []  # só biblioteca padrão
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
