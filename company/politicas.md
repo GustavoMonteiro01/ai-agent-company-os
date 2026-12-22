@@ -17,7 +17,7 @@ Pagamentos e contratações · publicar conteúdo ou alterar perfis em redes · 
 - Proibido desligar proteções do Claude Code. O `.claude/hooks/guard.py` é uma camada extra contra erro acidental, por cima das permissões nativas: bloqueia remoção recursiva fora de /tmp, push forçado, reset --hard, arquivos de segredo e APIs de publicação, e pede confirmação para alterar os próprios hooks e para ferramentas externas que não sejam de leitura. Não é um sandbox (ver "Limites" no README).
 
 ## Material público
-Em qualquer conteúdo que sai do repositório (proposta, post, apresentação, portfólio): não citar empregadores, clientes ou parceiros reais sem autorização por escrito, não publicar números internos e não descrever falhas de terceiros. Exemplos usam dados fictícios e dizem isso.
+Em qualquer conteúdo que sai do repositório (proposta, post, apresentação, portfólio): não citar empregadores, clientes ou parceiros reais sem autorização por escrito, não publicar números internos e não descrever falhas de terceiros. Exemplos usam dados simulados e dizem isso.
 
 ## Gestão de tarefas
 Uma ficha por tarefa em `ops/tasks/T-NNNN.md` (modelo em `templates/tarefa.md`). Status: backlog, planejada, em_execucao, em_revisao, aguardando_aprovacao, concluida, bloqueada, cancelada. `concluida` exige evidência; `bloqueada` exige motivo. O hook `validate_ops.py` recusa fichas fora do padrão.

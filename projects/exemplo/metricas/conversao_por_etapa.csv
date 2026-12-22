@@ -1,5 +1,5 @@
 etapa,entraram,avancaram,taxa_pct,fonte,status
-lead -> contato,1000,620,62.0,exportação do CRM (dados fictícios),fato
-contato -> reunião,620,210,33.9,exportação do CRM (dados fictícios),fato
-reunião -> proposta,210,120,57.1,exportação do CRM (dados fictícios),fato
-proposta -> contrato,120,36,30.0,exportação do CRM (dados fictícios),hipótese: período ainda aberto
+lead -> contato,1000,620,62.0,exportação do CRM (dados simulados),fato
+contato -> reunião,620,210,33.9,exportação do CRM (dados simulados),fato
+reunião -> proposta,210,120,57.1,exportação do CRM (dados simulados),fato
+proposta -> contrato,120,36,30.0,exportação do CRM (dados simulados),hipótese: período ainda aberto

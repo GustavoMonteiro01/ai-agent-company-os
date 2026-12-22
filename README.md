@@ -82,7 +82,7 @@ Cada linha da tabela tem teste, inclusive os desvios encontrados nas revisões e
 | `.claude/hooks/` + `settings.json` | travas de segurança e validação de fichas |
 | `.claude/rules/` | regras de segurança e de memória |
 | `company/` | identidade e políticas (inclui regra para material público) |
-| `projects/exemplo/` | projeto de demonstração com uma tabela entregue (dados fictícios) |
+| `projects/exemplo/` | projeto de demonstração com uma tabela entregue (dados simulados) |
 | `ops/` | tarefas, decisões, relatórios de revisão e `BOARD.md` gerado automaticamente |
 | `templates/` | modelos de tarefa, decisão, agente e nota de qualidade |
 | `scripts/` | `board.py` (quadro e validação) e `opslib.py` |
